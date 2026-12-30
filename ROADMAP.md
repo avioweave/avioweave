@@ -120,6 +120,29 @@ roadmap/issue — see avioweave/weather, avioweave/astronomy, avioweave/material
 and the terrain note at #19) or explicitly skipped as not reusable. Tracked as
 avioweave/avioweave#21 (epic).
 
+## Apiaries (own repo: avioweave/apiaries, working name)
+Hives, apiary layouts, and the processing/labeling side of honey production. Ties into Plants/
+Trees' bloom timing and Wildlife's pollinators.
+
+## Wineries (own repo: avioweave/wineries, working name)
+Vineyard rows, trellising, seasonal vine states, and winery processing/labeling. Ties into
+Weather's seasonal system and Surfaces' hillside terrain.
+
+## Pets (own repo: avioweave/pets, working name)
+Domesticated companion and working animals — cats and dogs by real breed, humane-society/shelter
+context, K-9 units for law enforcement. Distinct from Wildlife (native small species) and
+Menagerie (exotic/farm larger animals). K-9 content handled accurately and respectfully, not as
+a toy.
+
+## MIDI Player (own repo: avioweave/midi-player, working name)
+Browser MIDI playback (distinct from MIDI Forge's generation). Grounded in Lewis's real prior work,
+not guessed: Option A is the proven single-sample pitch-shift approach from his pre-bworlds
+Athens-Acropolis soundtrack player (GM/GS/XG/game-heuristic profiles, manual Track Sound Mapper,
+oscillator fallback). Option B is MOD-family playback (samples travel with the file, no licensing
+question). Option C is a self-authored, zero-licensing-risk OPL2 FM-chip emulator + `.CMF` support
+already shipping in GameMaker: Sandbox Edition, alongside its own piano-roll music editor and
+`.VOC` sample editor. Tracked as avioweave/avioweave#22 (epic); which option(s) ship is still open.
+
 ## 5. Multiplayer / multi-sim protocol (tracked here, no repo yet)
 Later phase, depends on Shuttle's messaging work landing first.
 - Minimal state-sync protocol: separate "where is this avatar/vehicle" traffic from
