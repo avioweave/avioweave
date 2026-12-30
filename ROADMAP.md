@@ -178,3 +178,12 @@ Later phase, depends on Shuttle's messaging work landing first.
   forward, without duplicating full-scene bandwidth
 - Federation: multiple independently-hosted sims and asset servers, standard discovery and
   trust/permission signaling between them, no central authority required
+
+## Boulders (own repo: avioweave/boulders, working name)
+Procedurally-generated boulder meshes instanced across mountain slopes/elevation bands (randomized rotation/scale)
+so mountains read as naturally rocky, grounded in the Gaea/World Machine/open-world-scatter precedent. Reuses
+avioweave/trees' seeded-location + instancing pattern and avioweave/surfaces' plan/scatter split rather than
+inventing a new one; explicitly does not duplicate surfaces' existing `scatterRocks()`. Rock-type PBR presets
+(granite, limestone, shale, sandstone) live in avioweave/materials#2, not here. The road-cut exposed-strata
+question Lewis raised is split: the rock-face surface itself is avioweave/surfaces#1, the cut-face geometry is
+avioweave/sim#1.
