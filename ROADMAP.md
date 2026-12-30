@@ -204,3 +204,30 @@ Separately: avioweave/plants#1 tracks filling in per-species moisture/shade site
 branch `feature/site-affinity-clustering`, not merged) for same-species/mixed-species clumping instead of pure
 random scatter — a placement-realism gap within Plants' existing native-habitat scope, unrelated to the
 Garden split above.
+
+## Emergency Services (own repo: avioweave/emergency-services, working codename)
+Police, fire and EMS vehicles, their stations/facilities, and dispatch chatter, from Lewis's wishlist: *"Then
+we can add emergency services - police/fire/ambulance, along with different vehicle types for each one that
+relies on vehicles. So we need police station, prison/jail/supermax, fire stations, hospitals, emergency
+codes/sounds, LEO chatter, e911 chatter/calls, etc... we want all types of fire engine trucks and vehicles
+(structure/brush) so some have big ladders on top where others are just hoses, some have a driver in the back
+to drive the tail end for short corners."* The "driver in the back" is the real tiller truck / tractor-drawn
+aerial apparatus category (a tillerman steers the rear axle independently for tight turns with a long ladder
+truck). The E911 dispatch center is grounded in Lewis's own sheriff's citizen academy observation: a dark room,
+multiple screens per desk, and a vertical red/yellow/green light pole above each desk as a status indicator.
+
+Split out as its own repo rather than folded into avioweave/automobiles (civilian cars/trucks for the county
+sim's roads) because police/fire/EMS fleets, their facilities, and dispatch procedure are a distinct domain.
+Together, automobiles (civilian) + emergency-services (police/fire/EMS) resolve Lewis's separate "motor
+vehicles" repo ask — no third generic vehicle repo was created; see that repo's README for the full reasoning
+and open questions (motorcycles/buses/construction vehicles not yet assigned anywhere).
+
+Audio routing was decided by reading avioweave/radio-chatter, avioweave/sounds and avioweave/sound-forge's
+actual READMEs rather than assuming: raw siren/air-horn/alert-tone effects route to avioweave/sounds (generated
+via avioweave/sound-forge when unrecordable), since Sounds already models per-vehicle/system sound catalogs.
+LEO radio chatter and E911 call/dispatch chatter stay in emergency-services itself, because radio-chatter's
+entire scripting model is aviation-specific (CTAF self-announce per FAA AIM 4-1-9) and doesn't generalize to
+10-codes or an E911 call-taking flow — this repo owns its own chatter/procedure engine instead.
+
+Repo scaffold only so far (README with the full vehicle/facility taxonomy and routing decisions, no models or
+audio yet).
