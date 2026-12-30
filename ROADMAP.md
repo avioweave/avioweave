@@ -47,6 +47,12 @@ Browser code editor for Shuttle scripts: syntax highlighting, local filesystem a
 straightforward git save/commit — the thing Second Life never gave scripters (in-world only
 editing, no local files, no unit tests, hard-to-trace compile errors).
 
+## Signs (own repo: avioweave/signs)
+Split out from Trace feedback once it was clear signage would cover roads, airports, railroads
+and walking/trail paths — too broad for a single tracker issue. Lewis traces a spot in
+avioweave/trace, exports GeoJSON, pastes it in; it becomes a dated observation file plus a
+catalog entry there. Active intake issue: avioweave/signs#1.
+
 ## 5. Multiplayer / multi-sim protocol (tracked here, no repo yet)
 Later phase, depends on Shuttle's messaging work landing first.
 - Minimal state-sync protocol: separate "where is this avatar/vehicle" traffic from
