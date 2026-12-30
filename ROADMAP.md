@@ -187,3 +187,20 @@ inventing a new one; explicitly does not duplicate surfaces' existing `scatterRo
 (granite, limestone, shale, sandstone) live in avioweave/materials#2, not here. The road-cut exposed-strata
 question Lewis raised is split: the rock-face surface itself is avioweave/surfaces#1, the cut-face geometry is
 avioweave/sim#1.
+
+## Garden (own repo: avioweave/garden, working name)
+Cultivated ornamentals and food crops (roses, hostas, tulips, tomato/vegetable rows, cultivars) for three.js,
+set in beds/rows/borders with their own structures (raised/planter beds, trellises, garden fencing, mulch,
+stepping-stone paths). Split out from avioweave/plants rather than folded into it: Plants' `scatterPlants` is a
+habitat-weighted *random* placement over a curated table of native Virginia/Mid-Atlantic species sourced to
+USDA PLANTS / NC State Toolbox / Lady Bird Johnson Wildflower Center — a deliberately planted bed is a different
+placement problem (explicit layout, not a probability field) and a different, unsourced species category
+(exotic cultivars, not native-range data). Reuses Plants' per-species date/zone/seed growth-stage engine
+(`plantState`/phenology, `climateShift`, `seedFromLocation`, `mulberry32`/`hash32`, wind sway) as a dependency —
+a tomato or rose still goes through budding/flowering/fruiting/dormancy on the same calendar machinery. Repo
+scaffold only so far (README with the full decision writeup, no generator code yet).
+
+Separately: avioweave/plants#1 tracks filling in per-species moisture/shade site-preference data (prototyped on
+branch `feature/site-affinity-clustering`, not merged) for same-species/mixed-species clumping instead of pure
+random scatter — a placement-realism gap within Plants' existing native-habitat scope, unrelated to the
+Garden split above.
