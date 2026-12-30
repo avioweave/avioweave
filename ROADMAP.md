@@ -25,7 +25,7 @@ and across LOD levels. Not literally SL sculpt-map images — the shared-topolog
   together, no shared-UV constraint — the "I don't need organic NURBS-style shapes" path
 - Exports usable by Wardrobe, AvioWeave Hangar, People, and general scene building
 
-## 3. Shuttle (working name) — object scripting language
+## 3. Shuttle (name confirmed) — object scripting language
 What LSL was to Second Life objects, but written so both client and server are free to
 parse/compile/run it however they choose (interpret, compile to WASM, ignore — their call).
 A script is a *declaration of intent* packaged with an asset, not code that runs directly.
