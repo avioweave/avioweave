@@ -204,3 +204,41 @@ Separately: avioweave/plants#1 tracks filling in per-species moisture/shade site
 branch `feature/site-affinity-clustering`, not merged) for same-species/mixed-species clumping instead of pure
 random scatter — a placement-realism gap within Plants' existing native-habitat scope, unrelated to the
 Garden split above.
+
+## Parks, Watercraft, Automobiles (own repos: avioweave/parks, avioweave/watercraft, avioweave/automobiles — working codenames)
+Lewis's wishlist (Dec 2026): *"We are also going to need a repo for watercraft, automobiles, parks & rec
+(camping, cabins, gates, trails, trail markers). We have the appalachia trail that comes through our
+county, as well as a few big parks. there is also the normal parks & rec stuff with picnic tables, bbq's,
+splashpad, fountains, different types of playground equipment, tennis courts, pickelball, skate park,
+soccer fields, baseball fields, pools & equipement (lifeguard), gate house, fire watch/lookout, overlook
+areas, benches, etc. Also - the park at Fantasyland is one of the last wooden playground parks, so
+that's another thing to support. paths around town have a few pedestrian bridges of varrying types, and
+one has a small botonical garden conservatory along it."* Split into three repos because watercraft and
+automobiles are distinct vehicle domains from each other and from aircraft/rail, not parks facilities:
+
+- **[Parks](https://github.com/avioweave/parks)** — camping/cabins/campground infrastructure, gates and
+  gate houses, trail systems with trail markers (incl. an Appalachian Trail–specific waymarking
+  reference: the real 2 in × 6 in white rectangular blazes per the ATC's published standard — Warren
+  County sits on the real A.T. corridor), picnic tables, BBQ grills, splash pads, fountains, benches,
+  multiple playground equipment eras (modern plastic/metal, accessible/inclusive, and a
+  wooden-playground-equipment variant citing **Fantasyland Playground** in Lions Park, Front Royal — a
+  community-built 1993 timber tower/slide/swing/tunnel structure, one of the last of its era locally,
+  real-world precedent for the 1970s–90s wooden-playground style before the industry mostly moved to
+  plastic/metal on safety/maintenance grounds), tennis/pickleball courts, skate parks, soccer and
+  baseball fields, pools with lifeguard equipment, fire watch/lookout towers, scenic overlook
+  structures, and pedestrian bridges (truss, suspension, simple beam) — explicitly distinct from
+  avioweave/railroad's rail bridges/trestles, which already existed and were checked first.
+  **Scoping call:** the "small botanical garden conservatory" along one pedestrian-bridge path (real
+  local match: Dr. Seide Memorial Botanical Gardens, bordering Lions Park) is scoped **out** of Parks —
+  tracked as a follow-up issue/repo decision rather than built here, since a conservatory building pulls
+  in greenhouse/horticultural modeling closer to avioweave/garden's domain than to Parks' bridge and
+  facility structures.
+- **[Watercraft](https://github.com/avioweave/watercraft)** — canoes, kayaks, small boats. Checked
+  first: avioweave/railroad (rail bridges only, no boats) and avioweave/water (hydrology only, no
+  vehicles) have no existing boat content; kognabo/calliope-run, flagged earlier this session as a
+  possible stub to reuse, 404s via the GitHub API — confirmed genuinely not reusable, not a duplicate.
+- **[Automobiles](https://github.com/avioweave/automobiles)** — cars and trucks for the county sim's
+  road network, distinct from Hangar (aircraft) and Railroad (rolling stock).
+
+All three are scaffold + README only so far (MIT, working-codename banners), created directly on their
+own `main` per the new-repo convention used throughout this session.
