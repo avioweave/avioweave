@@ -79,6 +79,23 @@ v0.1.0, 40 building types x 8 footprints x 4 LODs, full test suite). Not publish
 AvioWeave org yet — per standing note, that needs Lewis's explicit go-ahead to publish, not an
 oversight. Ask him if/when to publish.
 
+## Water (own repo: avioweave/water)
+Rivers, lakes and ponds: flow/currents, wake and reflection, depth tint, plus hydrology events —
+seasonal flooding, winter ice cover, drought levels affecting visible water extent. Feeds Weather's
+over-water lift work and Wildlife's fish habitat.
+
+## Wildlife (own repo: avioweave/wildlife, working name) + Menagerie (own repo: avioweave/menagerie, working name)
+Split by scale, not by domestic/exotic: Wildlife covers native small species (birds — including
+airport-relevant flock behavior, fish, turtles, frogs, toads). Menagerie covers larger animals —
+both Smithsonian Conservation Biology Institute-style exotics (Front Royal has a real SCBI site)
+and rural/farm livestock (horses, cows, chickens, turkeys, goats). Open question: whether exotics
+and livestock eventually split into two repos.
+
+## MIDI Forge (own repo: avioweave/midi-forge, working name)
+Seed-driven procedural instrumentals, ported from Kognabo's existing generator — **source not yet
+located**, tracked as avioweave/avioweave#18. Once found: port as-is and verify seed-for-seed
+output first, then extend to multiple genres (Lewis's own flagged gap) to feed Airwaves' stations.
+
 ## 5. Multiplayer / multi-sim protocol (tracked here, no repo yet)
 Later phase, depends on Shuttle's messaging work landing first.
 - Minimal state-sync protocol: separate "where is this avatar/vehicle" traffic from
