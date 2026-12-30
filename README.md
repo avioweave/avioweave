@@ -1,5 +1,8 @@
 # AvioWeave (org roadmap and tracker)
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 This repo is AvioWeave's missing "main" repo: not a library itself, but the org-wide
 backlog, cross-cutting Issues, and the roadmap tying every AvioWeave sub-project together.
 
