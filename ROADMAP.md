@@ -51,7 +51,33 @@ editing, no local files, no unit tests, hard-to-trace compile errors).
 Split out from Trace feedback once it was clear signage would cover roads, airports, railroads
 and walking/trail paths — too broad for a single tracker issue. Lewis traces a spot in
 avioweave/trace, exports GeoJSON, pastes it in; it becomes a dated observation file plus a
-catalog entry there. Active intake issue: avioweave/signs#1.
+catalog entry there. Active intake issue: avioweave/signs#1. Material/lighting follow-ups:
+avioweave/signs#2 (cracked/weathered paint base material) and #3 (retroreflective response to
+low vs. high beam headlights).
+
+## Weather (own repo: avioweave/weather)
+Clouds by type/altitude (cumulus, stratus, valley/ridge fog), a map weather overlay, radio weather
+broadcasts, and real flight effects (thermals, ridge lift/sink, gusts, density altitude) for
+aircraft, gliders and paragliders. Needs real aerodynamics sourcing before release, not guesswork.
+
+## Sounds (own repo: avioweave/sounds) + Sound Forge (own repo: avioweave/sound-forge)
+Sounds is the aviation/sim sound-effects catalog (engines, warnings, cabin announcements, EMS/
+helicopter, balloon flame, paraglider/window wind noise, jet door, repairs, magneto L/R/BOTH,
+switch clicks, dial click-vs-smooth sweeps, radio-click landing lights) — running intake, same
+pattern as Signs. Sound Forge is a companion sfxr/bfxr-style parametric generator for sounds that
+are hard to license/record (clicks, detents, servo whines, tones), feeding Sounds' catalog format.
+
+## Airwaves (own repo: avioweave/airwaves, working name)
+In-sim music radio stations (first concepts: 80s, hold/lounge jazz, aerobics), separate from
+Radio Chatter (air traffic voice). Needs real phrase-splitting and DJ-interrupt tooling, not just
+a playlist — the music/station logic should be as visible and reusable as everything else here.
+Needs licensed music content before anything real ships.
+
+## Buildings (avioweave/buildings — private, not yet on GitHub)
+Procedural three.js buildings already exist at `~/dev/avioweave-buildings` (Forgejo-private,
+v0.1.0, 40 building types x 8 footprints x 4 LODs, full test suite). Not published to the public
+AvioWeave org yet — per standing note, that needs Lewis's explicit go-ahead to publish, not an
+oversight. Ask him if/when to publish.
 
 ## 5. Multiplayer / multi-sim protocol (tracked here, no repo yet)
 Later phase, depends on Shuttle's messaging work landing first.
