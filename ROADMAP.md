@@ -105,6 +105,30 @@ while designing effects — the `spectrum` module is built for exactly this), As
 eclipse timelines), Cockpit Designer (gauge-style widgets). No consumer wired up yet; this is a
 library-only port pending a first real use. Tracked as avioweave/avioweave#20.
 
+## UI Controls (own repo: avioweave/ui-controls, working name)
+Browser-rendered game UI controls, ported whole from Kognabo's `@kognabo/lab-controls` (1.6.0):
+action bars, radial menus, direction pads, HUD bars (health/XP/status), minimap, inventory grid,
+dialogs, forms, i18n — 230+ exports across 16 subpaths. Distinct from avioweave/controls (which
+reads *physical* USB hardware via WebHID/Gamepad API) — this is what gets drawn on screen.
+2553 tests passing, clean typecheck, clean multi-entry build (one Node-26 `localStorage`
+test-environment quirk worked around, documented in the repo's README, not a defect in the
+ported code). No AvioWeave consumer wired up yet. Candidate first use: Sim's touch/keyboard
+vehicle steering (`direction-pad`, `horizontal-swipe-control`) and a keybind-presentation widget
+(`key-badge`) for onboarding. Tracked as avioweave/avioweave#23.
+
+## Typeface (own repo: avioweave/typeface, working name)
+Custom type family ported from Kognabo's `@kognabo/font`: original outlines (no third-party
+glyph tracing, explicit provenance rule), OCR readability and ambiguous-glyph disambiguation
+(I/l/1, O/0, S/5, B/8, rn/m) as hard design requirements, real OpenType features implemented in
+the binary (GPOS kerning, GSUB ligatures/slashed-zero/fractions/contextual ordinals), `fsType=0`
+unrestricted embedding matching its MIT license. **Not finished**: four design concepts exist
+and Kognabo's own evaluation scorecard declared itself superseded (kognabo/font#135, #138) —
+all four score differently on the old rubric but render near-identically, so concept-selection
+is still open. A fuller 386-glyph `Kognabo-Regular.ttf` with real kerning/ligatures was found in
+the port's test fixtures; whether it's the resolved answer to that open question isn't
+established. Candidate use once resolved: cockpit HUD overlays, Ground School reading material,
+Trace annotations, and typography across every repo's demo site. Tracked as avioweave/avioweave#24.
+
 ## bworlds/Kognabo survey (mining the predecessor engines)
 A survey of bworlds (the original tile-based world game, ~80 packages, predecessor) and Kognabo
 (bworlds' successor split into ~20 standalone repos on git.lewismoten.com, which in turn feeds
@@ -114,11 +138,14 @@ everything in bworlds that *didn't* make the jump into a standalone Kognabo repo
 vehicle traversal packages, tile-sign, tile-water, watercraft-support, atlas, terrain-splat-
 support, worldgen, runtime-weather, runtime-celestial*, tree-support, map-building, etc.) turned
 out to be tightly coupled to bworlds' own 2D tile-grid/plugin-registry engine — not portable as
-standalone repos without dragging that whole engine along. Charts (above) was the one clean
-exception. Everything else was mined for ideas only (noted on the relevant existing repo's
-roadmap/issue — see avioweave/weather, avioweave/astronomy, avioweave/materials, avioweave/trees,
-and the terrain note at #19) or explicitly skipped as not reusable. Tracked as
-avioweave/avioweave#21 (epic).
+standalone repos without dragging that whole engine along. Charts, UI Controls and Typeface
+(above) were the three clean exceptions, once the search widened to the rest of the live Kognabo
+org per Lewis's own leads (each Kognabo library ships its own demo/game; the controls widgets
+and the font project were specifically his tips, not found by package-name guessing alone).
+Everything else was mined for ideas only (noted on the relevant existing repo's roadmap/issue —
+see avioweave/weather, avioweave/astronomy, avioweave/materials, avioweave/trees, and the
+terrain note at #19) or explicitly skipped as not reusable. Tracked as avioweave/avioweave#21
+(epic).
 
 ## 5. Multiplayer / multi-sim protocol (tracked here, no repo yet)
 Later phase, depends on Shuttle's messaging work landing first.
