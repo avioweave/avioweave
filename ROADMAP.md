@@ -96,6 +96,30 @@ Seed-driven procedural instrumentals, ported from Kognabo's existing generator �
 located**, tracked as avioweave/avioweave#18. Once found: port as-is and verify seed-for-seed
 output first, then extend to multiple genres (Lewis's own flagged gap) to feed Airwaves' stations.
 
+## Charts (own repo: avioweave/charts, working name)
+Framework-agnostic chart scale/tick/series/theme/transition/audio-spectrum helpers, ported
+whole from Kognabo's `@kognabo/charts` (git.lewismoten.com) — the core library has zero
+dependency on Kognabo's tile-world engine, 993 tests passing, clean build after the port.
+Candidate consumers: Ground School (quiz/progress charts), Sound Forge (waveform/spectrum view
+while designing effects — the `spectrum` module is built for exactly this), Astronomy (orbit/
+eclipse timelines), Cockpit Designer (gauge-style widgets). No consumer wired up yet; this is a
+library-only port pending a first real use. Tracked as avioweave/avioweave#20.
+
+## bworlds/Kognabo survey (mining the predecessor engines)
+A survey of bworlds (the original tile-based world game, ~80 packages, predecessor) and Kognabo
+(bworlds' successor split into ~20 standalone repos on git.lewismoten.com, which in turn feeds
+avioweave/sim) for content beyond the MIDI/music system (tracked separately at #18). Full
+findings written to `~/.hermes/state/handoff/bworlds-kognabo-survey.md`. Summary: almost
+everything in bworlds that *didn't* make the jump into a standalone Kognabo repo (the map-*
+vehicle traversal packages, tile-sign, tile-water, watercraft-support, atlas, terrain-splat-
+support, worldgen, runtime-weather, runtime-celestial*, tree-support, map-building, etc.) turned
+out to be tightly coupled to bworlds' own 2D tile-grid/plugin-registry engine — not portable as
+standalone repos without dragging that whole engine along. Charts (above) was the one clean
+exception. Everything else was mined for ideas only (noted on the relevant existing repo's
+roadmap/issue — see avioweave/weather, avioweave/astronomy, avioweave/materials, avioweave/trees,
+and the terrain note at #19) or explicitly skipped as not reusable. Tracked as
+avioweave/avioweave#21 (epic).
+
 ## 5. Multiplayer / multi-sim protocol (tracked here, no repo yet)
 Later phase, depends on Shuttle's messaging work landing first.
 - Minimal state-sync protocol: separate "where is this avatar/vehicle" traffic from
