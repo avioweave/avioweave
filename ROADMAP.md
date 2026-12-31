@@ -204,3 +204,25 @@ Separately: avioweave/plants#1 tracks filling in per-species moisture/shade site
 branch `feature/site-affinity-clustering`, not merged) for same-species/mixed-species clumping instead of pure
 random scatter — a placement-realism gap within Plants' existing native-habitat scope, unrelated to the
 Garden split above.
+
+## Road Work (own repo: avioweave/road-work, working codename)
+Road-crew work zones: traffic-control devices (cones, traffic drums/pylons, barricades — plastic
+sawhorse, three-rail, folding, interlocking orange/white — jersey barriers in concrete/white/yellow
+with scuff-mark wear, water-filled barriers, orange plastic construction fence, matrix message board
+trailer, flood lights, flashing work-in-progress signals, open-manhole guard rails, hard hats, and a
+flagger holding a sign on a pole) plus the road/utility work-in-progress state and crew equipment
+(paved/scraped/aggregate-base/curbwork surface condition states, asphalt-with-tack-coat and
+concrete-with-reinforcement application states, geotextiles/geogrids, stormwater structures, utility
+conduits/pipes with APWA-uniform-color-code locate markings, grade stakes and hub lines, survey
+instruments, field-testing equipment, compact power equipment, hand tools, portable power/lighting,
+erosion/sediment controls, worker PPE, job trailers, water coolers, an open road trench, a jackhammer,
+a diamond saw cutting a control-joint groove in asphalt, and portable restrooms).
+
+Depends on avioweave/signs for sign-face/post geometry rather than duplicating it — road-work's own
+signage content is scoped to the flagger-held-sign rig and the matrix message board trailer (a towed,
+powered, reconfigurable display), both genuinely distinct from Signs' static sign-on-post model.
+Depends on avioweave/materials and avioweave/surfaces for the actual asphalt/concrete/gravel PBR look
+and terrain-scale ground classes; this repo covers geometry and condition state only (milled edges,
+aggregate gradation, curb forms, wet tack-coat sheen, exposed rebar meshes, the trench itself) layered
+on top, not new material/texture work. Repo scaffold only so far (README with the wishlist, catalog
+and scoping decisions; no generator code yet).
