@@ -6,6 +6,25 @@ features, behaviors, and acceptance criteria, loose enough that literally anyone
 with an LLM doing the compiling. Name: **Draft** — the real weaving term for a loom's written
 setup instructions (the Warp/Weft/Shuttle naming lineage continues).
 
+## Refinement (same day, Lewis): verbosity is the actual mechanism, and it's cross-modal
+
+The real lever isn't "plain language instead of JSON" — it's **over-specification as a
+compatibility layer for weaker consumers**. A Draft spec should spell out exactly what a strong
+frontier model would otherwise infer on its own, specifically so a **smaller model with less
+context/tokens** (Kaylee's local Qwen 4 is the concrete, already-running example of exactly this
+kind of consumer) can execute it correctly without needing strong inference to fill gaps a
+terser spec would leave open. Think of it as writing instructions a weak model can't get wrong,
+not shorthand for a strong model to interpret cleverly.
+
+Lewis also named this as explicitly **cross-modal, not code-only**: the same discipline (be
+maximally explicit, don't rely on inference) applies whether the generative target is code
+(Shuttle scripts), images, 3D models, music, sound effects, or video — every one of those already
+has a "terse prompt gets you something plausible but wrong, verbose spec gets you something
+correct" problem in this project (e.g. image-prompt checking already exists for Claudia's
+gallery; `midi-forge`'s placeholder melody-walk bug was exactly a too-terse spec problem). Draft's
+first real instance targets Shuttle scripts specifically; the 4-section format below is meant to
+generalize to those other targets in later repos/sections, not be rebuilt from scratch each time.
+
 ## The one hard design rule: compile-once, not interpret-forever
 
 Discussed and agreed: an LLM reasoning about a Draft spec and producing a real `.shuttle.json`
