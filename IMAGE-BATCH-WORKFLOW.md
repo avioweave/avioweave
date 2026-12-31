@@ -12,9 +12,12 @@ curriculum changes rather than hand-editing an old one out of sync with the code
   to drop the file
 - `image_slot` — `course_cover` (per-course card/cover art) or `hero` (one site-wide banner per
   repo)
-- `aspect` — target aspect ratio (`4:5` for course covers, `21:9` for hero banners) — ask ChatGPT
-  to render at or near this ratio so cropping into the site's actual layout loses as little as
-  possible
+- `aspect` — target aspect ratio. **Correction (found 2026-12-31 wiring the first batch in):
+  course_cover must be `2:1`, not `4:5`** — the real engine (ground-school/boating-school/
+  driving-school's shared drill engine) ships cover art as `packs/<pack>/art/640/<id>.webp`
+  (640x320) and `packs/<pack>/art/1280/<id>.webp` (1280x640), both exactly 2:1. A 4:5 portrait
+  still works (it gets center-cropped to 2:1 before use) but loses the top/bottom of the frame,
+  so compose with the main subject already centered in the middle third. `hero` stays `21:9`.
 - `prompt` — the actual image prompt, already written to avoid real brand/agency marks, text in
   the image, and close-up faces (all three cause problems: logos are a licensing risk, baked-in
   text can't be localized/edited, and faces read as a specific invented "character" rather than
