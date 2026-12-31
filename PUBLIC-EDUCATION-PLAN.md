@@ -100,6 +100,33 @@ what's published, but keyboarding/typing fits naturally under Business/Tech and 
 build as a plug-and-play proof elective — genuinely reusable outside this school too (anyone
 practicing touch-typing, not just students). First elective to build: **Typing**.
 
+### 8b. Radio / ham radio (new, 2027-01-01)
+Real local grounding, all confirmed live against FCC public records (not `avioweave/airwaves`,
+which is in-sim music/DJ playback — this is licensing/engineering study content, a different
+repo: proposed `avioweave/radio-school`):
+
+- **Front Royal's actual broadcast stations**, good worked examples for a "how broadcast
+  licensing works" module: WZRV 95.3 FM and WFTR 1450 AM (both commercial, Royal Broadcasting
+  Inc.), WXDM 90.3 FM (noncommercial educational, licensed to Christendom Educational
+  Corporation — Christendom College's own station), plus two low-power FM translators relaying
+  other stations rather than originating programming: W221EQ 92.1 FM (class D, Winchester Radio
+  Broadcasters LLC) and W255CK 98.9 FM (class D noncommercial, 10W max, Positive Alternative
+  Radio Inc.). Real, good material for teaching commercial vs. noncommercial-educational class,
+  full-power vs. translator, and studio-vs-transmitter-site distinctions.
+- **Amateur (ham) radio licensing** — the FCC's 3 real license classes (Technician, General,
+  Amateur Extra) and the NCVEC-coordinated question pools behind each written exam are
+  genuinely public domain and republished everywhere (ARRL, ham study sites) — ideal
+  study-aid-only content, same framing as GED/SOL. First course to build: **Technician class**
+  exam prep (the entry-level written test), sourced live from the current NCVEC pool, not
+  memory.
+- **Note on sourcing, not publishing, private individuals**: Lewis mentioned a specific
+  neighbor's amateur radio tower/license as local color. That is a real person's private
+  property/identity, not something to name or locate in any published repo content — the city-
+  data.com aggregator page he linked lists real FCC registrants by name/address, which is public
+  record, but republishing a specific neighbor's home address in a GitHub repo is a different
+  and unnecessary privacy exposure. This repo should talk about the *types* of real stations and
+  license classes present in Warren County, never doxx a specific private resident.
+
 ### 9. Sports rules/plays
 A "how to play X" module — rules, positions, common plays — for real sports, starting with
 football since Warren County has real football fields already being modeled elsewhere in the
