@@ -28,9 +28,14 @@ presenting VA rules as universal.
 
 Planned courses (curriculum groups):
 1. **Noncommercial license ladder** — learner's permit (supervised driving, restrictions),
-   provisional/intermediate license (passenger/curfew restrictions), standard (full) license,
-   hardship/farm license (agricultural-use exception). What changes at each stage, how you
-   graduate.
+   provisional/intermediate license (passenger/curfew restrictions), standard (full) license.
+   **Correction (found during the 2026-12-31 build, fact-checked live against Code of Virginia
+   Title 46.2 Ch. 3 and VA DMV):** Virginia has no "hardship/farm license" class as originally
+   assumed here — the real mechanism is a court-ordered *restricted license*, issued only after
+   a suspension/revocation, not a separate rung on the normal ladder. The shipped course teaches
+   the real restricted-license mechanism instead of the fictional hardship/farm license; this
+   plan doc is corrected to match. Other states may have genuine farm/hardship provisions — note
+   per-state variation rather than assuming VA's rule is universal.
 2. **Commercial Driver's License (CDL) basics** — Class A (combination >26,001 lb towing
    >10,000 lb), Class B (single vehicle >26,001 lb), Class C (placarded hazmat or 16+ passenger,
    under the A/B weight threshold). Knowledge + skills test structure.
