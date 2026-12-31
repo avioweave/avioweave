@@ -86,3 +86,69 @@ no bell schedule, no truancy concept anywhere in this repo. Matches Lewis's expl
 Not built yet, queued after Math proves the pattern: Reading/Language Arts (needed first for the
 VA homeschool stanine-score track since that's core-subjects-only), Science, History & Social
 Science, the full GED 4-subject set, and the age-mode engine work from #6.
+
+## Additions (2027-01-01): electives, sports, local private/military/Catholic schools
+
+Fact-checked live against each school's own published source, not memory.
+
+### 8. Electives
+WCPS actually publishes a Program of Studies (wcpsva.org/programofstudies). Real elective
+categories found there: Business (Accounting, Entrepreneurship, Fashion Merchandising),
+Fine Arts, Engineering Foundations (Electronics, Energy/Power, Structural, Architecture),
+Journalism, Sociology, Public Speaking, Yearbook, Choir. No course named exactly "Typing" in
+what's published, but keyboarding/typing fits naturally under Business/Tech and is cheap to
+build as a plug-and-play proof elective — genuinely reusable outside this school too (anyone
+practicing touch-typing, not just students). First elective to build: **Typing**.
+
+### 9. Sports rules/plays
+A "how to play X" module — rules, positions, common plays — for real sports, starting with
+football since Warren County has real football fields already being modeled elsewhere in the
+AvioWeave family (parks/surfaces/carnival-grounds work). Scope as its own small course set,
+cross-linking to those spatial repos for the eventual 3D walkthrough rather than duplicating
+field geometry here. Content is public rules-of-the-game knowledge, no licensing/IP concerns
+(league rules themselves aren't copyrightable, team branding/logos would be and are out of
+scope).
+
+### 10. Randolph-Macon Academy (real, Front Royal boarding school)
+R-MA's own published Aviation Pathway is: Exploring Aviation (careers/survey course) →
+Ground School (explicitly preps for the FAA Private Pilot written/Airman Knowledge Test) →
+Drone Applications I (preps for the FAA Part 107 Commercial Drone Pilot Certificate; R-MA
+states it covers ~45% of their own Ground School requirement). This overlaps heavily with
+`avioweave/ground-school`, which already exists — treat R-MA's pathway as a cross-link/
+validation reference for ground-school's content, not a separate course set.
+
+**Open discrepancy, not resolved, flagging rather than guessing**: Wikipedia states R-MA
+dropped its Air Force JROTC program as of 2023. R-MA's own current site content still
+describes an active AFJROTC curriculum in detail (aerospace science, rocketry, navigation,
+leadership/drill). If a military-pathway elective (aerospace science, leadership/drill
+fundamentals, physical fitness standards) gets built, it needs a fresh check of R-MA's current
+site at build time to confirm the program is still live before citing it as current.
+
+### 11. Chelsea Academy / Seton Home Study School / Christendom College (Catholic classical track)
+All three are real, local (Front Royal), and share a recognizable pattern: a classical Catholic
+liberal-arts curriculum built on Latin/French, "Great Books," 4 years of Theology/Religion as a
+core requirement (not an elective), and (at Christendom) majors in History, Theology,
+Philosophy, Political Science & Economics, Classics, English, and Mathematics under an
+explicitly Catholic-worldview core curriculum.
+
+Proposed as an **optional elective/pathway track** inside this repo, not a replacement for the
+core SOL subjects: Latin I/II, a "Great Books" literature track, Civics, and — carefully — a
+**Theology/Religion course that explicitly teaches Catholic doctrine AS Catholic doctrine**,
+labeled plainly by tradition and sourced from the Church's own catechism/official teaching
+documents, never presented as a universal or sim-endorsed truth claim. Framing matches #12
+below.
+
+### 12. Church Sunday-school perspectives (sensitive — scoped, not yet built)
+Lewis's own framing: he and his sister "wish we could sit in and learn from their perspective" —
+this is explicitly about exposure to how different traditions teach their own kids, not about
+the sim asserting any one tradition's claims as fact. Asked Lewis directly how to frame this;
+the clarification card timed out, so defaulting to the one approach that avoids the two failure
+modes (platforming one tradition as default-true, or flattening real differences into mush):
+
+**Default (reversible, not yet built): strictly comparative/descriptive.** Each tradition's own
+Sunday-school-level teaching, clearly labeled by denomination/tradition, sourced from that
+tradition's own official materials (catechism, confession of faith, etc.), presented side by
+side rather than blended, and never narrated in the sim's own voice as if it were the objectively
+correct account. No actual content has been written yet — this section is scope only, pending
+Lewis's confirmation of the framing before any real build starts.
+
