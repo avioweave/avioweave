@@ -204,3 +204,15 @@ Separately: avioweave/plants#1 tracks filling in per-species moisture/shade site
 branch `feature/site-affinity-clustering`, not merged) for same-species/mixed-species clumping instead of pure
 random scatter — a placement-realism gap within Plants' existing native-habitat scope, unrelated to the
 Garden split above.
+
+## Heavy Equipment (own repo: avioweave/heavy-equipment, working codename)
+Construction and paving machinery, grouped by function rather than a flat list: earthmoving (excavators,
+bulldozers, dump trucks, backhoes, wheel loaders, skid steer loaders, trenchers, scrapers, motor graders,
+tractors), paving train (cold planers, remixing transfer vehicles, asphalt pavers, slipform pavers, chip
+spreaders, rack distributors, shoulder spreaders, line striping machines, asphalt plants), lifting (forklifts
+incl. rough-terrain, hydraulic cranes, truck cranes, scissor lifts, pile drivers), concrete (ready-mix truck
+mixers, stationary/portable concrete mixers), and compaction (soil compactors, road reclaimers, hydraulic
+breakers). Sourced from Lewis's own verbatim wishlist (quoted in full in the repo's README), which contained
+one typo — "rack ddistributors" — corrected to "rack distributors" in the catalog. Distinct from
+avioweave/materials and avioweave/surfaces (PBR materials/ground textures, not equipment geometry). Repo
+scaffold only so far (README with the full catalog, no generator code yet).
